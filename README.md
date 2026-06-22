@@ -1,1 +1,0 @@
-This project is a implementation of classifying percussive damages on the surface of wood pieces with haralick feature analysis
